@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; background:plum; margin:0; padding:20px; }
+.container { max-width:1100px; margin:0 auto; }
+.layout { display:flex; gap:20px; }
+.products { flex:2; }
+.cart { flex:1; background:pink; padding:12px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(180px,1fr)); gap:12px; }
+.card { background:palegoldenrod; padding:12px; border-radius:8px; box-shadow:0 1px 6px rgba(0,0,0,0.04); }
+.card h3 { margin:0 0 8px 0; }
+.card p { margin:0 0 12px 0; }
+button { padding:8px 10px; border-radius:6px; border:0; cursor:pointer; }
+.cart-item { display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid #eee; }
+.cart-total { font-weight:bold; padding-top:8px; }
+.modal-backdrop { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.4); }
+.modal { background:peachpuff; padding:16px; border-radius:8px; width:320px; position:relative; }
+.modal .close { position:absolute; right:6px; top:6px; border:0; background:transparent; font-size:18px; }
+input[type=number] { padding:6px; }
+input, label { display:block; width:100%; margin-bottom:8px; }
+@media (max-width:800px) { .layout { flex-direction:column; } }
